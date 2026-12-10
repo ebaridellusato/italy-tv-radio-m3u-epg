@@ -1,17 +1,91 @@
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.env
-.pytest_cache/
-.ruff_cache/
-dist/
-build/
-*.egg-info/
-# I token Akamai/Rai sono effimeri: mai committare URL risolti con token
-playlist/*.tokenized.m3u
-playlist/*.tmp
-# Cache EPG grezza (rigenerabile)
-cache/
-*.log
-.DS_Store
+name: "Aggiorna playlist M3U e Guida TV (XMLTV)"
+
+# ---------------------------------------------------------------
+# Aggiornamento automatico ogni 6 ore + avvio manuale
+# I file generati (playlist/italy.m3u, playlist/italy.xmltv.xml)
+# vengono committati nel repo e pubblicati su GitHub Pages.
+# ---------------------------------------------------------------
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # ogni 6 ore (00, 06, 12, 18 UTC)
+  workflow_dispatch:          # pulsante "Run workflow" nella scheda Actions
+  push:
+    branches: [main]
+    paths:
+      - "config/**"
+      - "src/**"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-playlist
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: "Genera M3U + XMLTV"
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Checkout"
+        uses: actions/checkout@v4
+
+      - name: "Setup Python 3.12"
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: "Installa dipendenze"
+        run: pip install -r requirements.txt
+
+      - name: "Genera playlist e guida"
+        run: python -m src.main --config config/channels.yaml --out playlist/
+
+      - name: "Valida i file generati"
+        run: |
+          python scripts/validate_streams.py --playlist playlist/italy.m3u --xmltv playlist/italy.xmltv.xml || true
+          echo "--- Anteprima M3U (prime 30 righe) ---"
+          head -n 30 playlist/italy.m3u
+          echo "--- Statistiche ---"
+          cat playlist/stats.json
+
+      - name: "Commit dei file aggiornati"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add playlist/italy.m3u playlist/italy.xmltv.xml playlist/stats.json
+          if git diff --cached --quiet; then
+            echo "Nessuna modifica: playlist già aggiornata."
+          else
+            git commit -m "chore: aggiornamento automatico playlist + guida TV ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git push
+          fi
+
+      - name: "Prepara GitHub Pages"
+        uses: actions/configure-pages@v5
+
+      - name: "Carica artefatto Pages"
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "playlist/"
+
+  deploy:
+    name: "Pubblica su GitHub Pages"
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: "Deploy"
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+# URL finali dopo la prima pubblicazione:
+#   Playlist: https://ebaridellusato.github.io/italy-tv-radio-m3u-epg/italy.m3u
+#   Guida:    https://ebaridellusato.github.io/italy-tv-radio-m3u-epg/italy.xmltv.xml
