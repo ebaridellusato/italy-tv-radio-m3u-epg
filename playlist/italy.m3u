@@ -20,13 +20,7 @@ https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(c5)/index
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(i1)/index.m3u8
 
 #EXTINF:-1 tvg-id="La7.it" tvg-name="La7" tvg-chno="7" group-title="Generale",007 - La7
-https://d15umi5iaezxgx.cloudfront.net/LA7/DRM/DASH-B/Live.mpd|https://d15umi5iaezxgx.cloudfront.net/LA7/DRM/HLS-B/Live.m3u8
-
-#EXTINF:-1 tvg-id="TV8.it" tvg-name="TV8" tvg-chno="8" group-title="Generale",008 - TV8
-https://www.discoveryplus.it/dirette-tv/tv8
-
-#EXTINF:-1 tvg-id="Nove.it" tvg-name="Nove" tvg-chno="9" group-title="Generale",009 - Nove
-https://www.discoveryplus.it/dirette-tv/nove
+https://d15umi5iaezxgx.cloudfront.net/LA7/DRM/HLS/Live.m3u8
 
 #EXTINF:-1 tvg-id="Mediaset20.it" tvg-name="Mediaset 20" tvg-chno="20" group-title="Generale",020 - Mediaset 20
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(lb)/index.m3u8
@@ -46,14 +40,11 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606812&output=45&fo
 #EXTINF:-1 tvg-id="RaiPremium.it" tvg-name="Rai Premium" tvg-chno="25" group-title="Serie TV",025 - Rai Premium
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606813&output=45&forceUserAgent=raiplayappletv.m3u8
 
-#EXTINF:-1 tvg-id="Cielo.it" tvg-name="Cielo" tvg-chno="26" group-title="Generale",026 - Cielo
-https://www.discoveryplus.it/dirette-tv/cielo
-
 #EXTINF:-1 tvg-id="Twentyseven.it" tvg-name="27 Twentyseven" tvg-chno="27" group-title="Cinema",027 - 27 Twentyseven
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(27)/index.m3u8
 
 #EXTINF:-1 tvg-id="TV2000.it" tvg-name="TV2000" tvg-chno="28" group-title="Generale",028 - TV2000
-https://www.tv2000.it/dirette-tv
+https://www.play2000.it/play/live/1
 
 #EXTINF:-1 tvg-id="RaiGulp.it" tvg-name="Rai Gulp" tvg-chno="29" group-title="Bambini",029 - Rai Gulp
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606810&output=45&forceUserAgent=raiplayappletv.m3u8
@@ -64,20 +55,11 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606811&output=45&fo
 #EXTINF:-1 tvg-id="RaiNews24.it" tvg-name="Rai News 24" tvg-chno="31" group-title="News",031 - Rai News 24
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606806&output=45&forceUserAgent=raiplayappletv.m3u8
 
-#EXTINF:-1 tvg-id="RealTime.it" tvg-name="Real Time" tvg-chno="31" group-title="Intrattenimento",031 - Real Time
-https://www.discoveryplus.it/dirette-tv/real-time
-
-#EXTINF:-1 tvg-id="FoodNetwork.it" tvg-name="Food Network" tvg-chno="33" group-title="Cucina",033 - Food Network
-https://www.discoveryplus.it/dirette-tv/food-network
-
 #EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" tvg-chno="33" group-title="Documentari",033 - Rai Storia
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606814&output=45&forceUserAgent=raiplayappletv.m3u8
 
 #EXTINF:-1 tvg-id="RaiCultura.it" tvg-name="Rai Cultura" tvg-chno="34" group-title="Documentari",034 - Rai Cultura
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606815&output=45&forceUserAgent=raiplayappletv.m3u8
-
-#EXTINF:-1 tvg-id="Giallo.it" tvg-name="Giallo" tvg-chno="35" group-title="Serie TV",035 - Giallo
-https://www.discoveryplus.it/dirette-tv/giallo
 
 #EXTINF:-1 tvg-id="La5.it" tvg-name="La5" tvg-chno="36" group-title="Intrattenimento",036 - La5
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(la5)/index.m3u8
@@ -94,17 +76,11 @@ https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(boing)/in
 #EXTINF:-1 tvg-id="Cartoonito.it" tvg-name="Cartoonito" tvg-chno="40" group-title="Bambini",040 - Cartoonito
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(cartoonito)/index.m3u8
 
-#EXTINF:-1 tvg-id="Focus.it" tvg-name="Focus" tvg-chno="41" group-title="Documentari",041 - Focus
-https://www.discoveryplus.it/dirette-tv/focus
-
 #EXTINF:-1 tvg-id="Tgcom24.it" tvg-name="Tgcom24" tvg-chno="45" group-title="News",045 - Tgcom24
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(tgcom24)/index.m3u8
 
 #EXTINF:-1 tvg-id="MediasetExtra.it" tvg-name="Mediaset Extra" tvg-chno="46" group-title="Intrattenimento",046 - Mediaset Extra
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(extra)/index.m3u8
-
-#EXTINF:-1 tvg-id="DMAX.it" tvg-name="DMAX" tvg-chno="52" group-title="Documentari",052 - DMAX
-https://www.discoveryplus.it/dirette-tv/dmax
 
 #EXTINF:-1 tvg-id="RaiSport.it" tvg-name="Rai Sport" tvg-chno="58" group-title="Sport",058 - Rai Sport
 https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606807&output=45&forceUserAgent=raiplayappletv.m3u8
@@ -149,7 +125,7 @@ https://streamcdng18-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/rad
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/play1.m3u8
 
 #EXTINF:-1 tvg-id="RadioItalia.it" tvg-name="Radio Italia" tvg-chno="115" group-title="Radio - Musica",115 - Radio Italia
-https://icecast.unitedradio.it/RadioItalia.mp3
+https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8
 
 #EXTINF:-1 tvg-id="RTL1025.it" tvg-name="RTL 102.5" tvg-chno="116" group-title="Radio - Musica",116 - RTL 102.5
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist.m3u8

@@ -231,21 +231,30 @@ channels:
     source_id: "extra"
     category: "Intrattenimento"
 
-  # ---------------- TV — Altri editori (adapter discovery) ----------------
+  # ---------------- TV — Altri editori ----------------
+  # La7: unico stream HLS ufficiale pubblicato (cartella "DRM" ma master
+  # playlist in chiaro; le varianti usano FairPlay SAMPLE-AES, riproducibili
+  # da Safari/iOS e player con FairPlay; VLC/Android nativo può non reggerlo).
   - lcn: 7
     name: "La7"
     tvg_id: "La7.it"
     publisher: la7
     adapter: discovery
-    source_id: "https://www.la7.it/dirette-tv"
+    source_id: "https://d15umi5iaezxgx.cloudfront.net/LA7/DRM/HLS/Live.m3u8"
     category: "Generale"
 
+  # Discovery+/WBD: le dirette di TV8, Nove, Cielo, Real Time, Food Network,
+  # Giallo, Focus, DMAX richiedono ORA ACCOUNT su discoveryplus.it: nessun
+  # flusso HLS pubblico in chiaro è più esposto. Canali disabilitati nella
+  # playlist (enabled: false) finché l'editore non ripubblica stream pubblici.
+  # Riattivare cambiando source_id con l'URL HLS ufficiale e enabled: true.
   - lcn: 8
     name: "TV8"
     tvg_id: "TV8.it"
     publisher: discovery
     adapter: discovery
     source_id: "https://www.discoveryplus.it/dirette-tv/tv8"
+    enabled: false
     category: "Generale"
 
   - lcn: 9
@@ -254,22 +263,16 @@ channels:
     publisher: discovery
     adapter: discovery
     source_id: "https://www.discoveryplus.it/dirette-tv/nove"
+    enabled: false
     category: "Generale"
 
-  - lcn: 26
-    name: "Cielo"
-    tvg_id: "Cielo.it"
-    publisher: discovery
-    adapter: discovery
-    source_id: "https://www.discoveryplus.it/dirette-tv/cielo"
-    category: "Generale"
-
+  # TV2000: nuova pagina diretta ufficiale (giu 2026, ex tv2000.it/dirette-tv)
   - lcn: 28
     name: "TV2000"
     tvg_id: "TV2000.it"
     publisher: tv2000
     adapter: discovery
-    source_id: "https://www.tv2000.it/dirette-tv"
+    source_id: "https://www.play2000.it/play/live/1"
     category: "Generale"
 
   - lcn: 31
@@ -278,6 +281,7 @@ channels:
     publisher: discovery
     adapter: discovery
     source_id: "https://www.discoveryplus.it/dirette-tv/real-time"
+    enabled: false
     category: "Intrattenimento"
 
   - lcn: 52
@@ -286,6 +290,7 @@ channels:
     publisher: discovery
     adapter: discovery
     source_id: "https://www.discoveryplus.it/dirette-tv/dmax"
+    enabled: false
     category: "Documentari"
 
   - lcn: 33
@@ -294,6 +299,7 @@ channels:
     publisher: discovery
     adapter: discovery
     source_id: "https://www.discoveryplus.it/dirette-tv/food-network"
+    enabled: false
     category: "Cucina"
 
   - lcn: 35
@@ -302,6 +308,7 @@ channels:
     publisher: discovery
     adapter: discovery
     source_id: "https://www.discoveryplus.it/dirette-tv/giallo"
+    enabled: false
     category: "Serie TV"
 
   - lcn: 41
@@ -310,7 +317,17 @@ channels:
     publisher: discovery
     adapter: discovery
     source_id: "https://www.discoveryplus.it/dirette-tv/focus"
+    enabled: false
     category: "Documentari"
+
+  - lcn: 26
+    name: "Cielo"
+    tvg_id: "Cielo.it"
+    publisher: discovery
+    adapter: discovery
+    source_id: "https://www.discoveryplus.it/dirette-tv/cielo"
+    enabled: false
+    category: "Generale"
 
   # ---------------- Radio (LCN 101+) ----------------
   - lcn: 101
@@ -422,7 +439,8 @@ channels:
     tvg_id: "RadioItalia.it"
     publisher: radio
     adapter: radio
-    source_id: "https://icecast.unitedradio.it/RadioItalia.mp3"
+    # HLS audio ufficiale pubblicato su radioitalia.it (giu 2026)
+    source_id: "https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8"
     category: "Radio - Musica"
 
   - lcn: 116

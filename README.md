@@ -72,16 +72,24 @@ python -m pytest -q
 
 ## 📋 Canali inclusi
 
-**TV (LCN 1–99):** Rai 1, Rai 2, Rai 3, Rete 4, Canale 5, Italia 1, La7, TV8,
-NOVE, Rai 4, Rai 5, Rai Movie, Rai Premium, Mediaset 20, Iris, Twentyseven,
+**TV attivi (LCN 1–58):** Rai 1, Rai 2, Rai 3, La7, Rete 4, Canale 5, Italia 1,
+Rai 4, Rai 5, Rai Movie, Rai Premium, TV2000, Mediaset 20, Iris, Twentyseven,
 La5, Cine34, Top Crime, Boing, Cartoonito, Rai Gulp, Rai Yoyo, Rai News 24,
-Rai Storia, Rai Scuola, Rai Sport, TGCOM24, Mediaset Extra, La7d, Real Time,
-DMAX, Food Network, Giallo, TV2000, San Marino RTV…
+Rai Storia, Rai Cultura, Rai Sport, TGCOM24, Mediaset Extra.
 
-**Radio (LCN 101+):** Rai Radio 1/2/3, Radio Capital, Radio Deejay, Radio 105,
-RDS, RTL 102.5, Radio Kiss Kiss, RMC, Radio Italia…
+**Radio (LCN 101+):** Rai Radio 1/2/3/Live/Classica, Radio 105, R101,
+Virgin Radio, Radio Monte Carlo, Radio Norba, Radio Deejay, Radio Capital,
+m2o, Radio Italia, RTL 102.5, Radio Kiss Kiss, RDS, Radio 24…
 
-Catalogo completo e modificabile: [`config/channels.yaml`](config/channels.yaml).
+> **Nota trasparenza:** i canali Discovery+ (TV8, Nove, Cielo, Real Time,
+> Food Network, Giallo, Focus, DMAX) richiedono ora un **account
+> discoveryplus.it**: l'editore non pubblica più flussi HLS aperti.
+> Sono presenti in `config/channels.yaml` con `enabled: false` e verranno
+> riattivati automaticamente al primo aggiornamento quando l'editore
+> ripubblicherà stream pubblici. La7 usa l'unico HLS ufficiale disponibile
+> (FairPlay: pieno su Safari/iOS; su VLC/Android può non riprodursi).
+
+Catalogo completo: [`config/channels.yaml`](config/channels.yaml).
 
 ## ⚖️ Note legali
 

@@ -20,7 +20,15 @@ from src.utils import http
 
 log = logging.getLogger(__name__)
 
-GUIDA_URL = "https://www.raiplay.it/guida-tv.html"
+GUIDA_URLS = [
+    "https://www.raiplay.it/guidatv",        # URL attuale (giu 2026)
+    "https://www.raiplay.it/guida-tv.html",  # URL storico, fallback
+]
+
+# NOTA: il palinsesto della guida Rai viene caricato client-side dal
+# web component rai-tv-guide.js. Il grabber estrae i dati quando Rai
+# li espone in pagina (o quando l'endpoint interno è raggiungibile);
+# se il runner non riceve dati, la build mantiene l'ultima XMLTV valida.
 
 # Alias nome pagina -> tvg_id (channels.yaml)
 ALIASES = {
@@ -58,9 +66,12 @@ def _walk(obj, programmes: list):
 
 
 def grab_rai_epg() -> list[dict]:
-    r = http.get(GUIDA_URL)
-    if r is None or r.status_code != 200:
-        log.warning("RaiPlay EPG: pagina guida non raggiungibile")
+    for url in GUIDA_URLS:
+        r = http.get(url)
+        if r is not None and r.status_code == 200:
+            break
+    else:
+        log.warning("RaiPlay EPG: nessuna pagina guida raggiungibile")
         return []
     soup = BeautifulSoup(r.text, "lxml")
     programmes_raw: list = []

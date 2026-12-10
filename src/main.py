@@ -38,7 +38,11 @@ log = logging.getLogger("main")
 def load_channels(config_path: str) -> list[dict]:
     with open(config_path, encoding="utf-8") as f:
         data = yaml.safe_load(f)
-    return data.get("channels", [])
+    channels = data.get("channels", [])
+    disabled = [c["name"] for c in channels if not c.get("enabled", True)]
+    if disabled:
+        log.info("Canali disabilitati (flusso ufficiale non più pubblico): %s", ", ".join(disabled))
+    return [c for c in channels if c.get("enabled", True)]
 
 
 def resolve_channel(ch: dict, offline: bool) -> dict:
