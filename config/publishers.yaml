@@ -1,0 +1,50 @@
+# Editori supportati — sorgenti ufficiali pubbliche
+# Ogni adapter estrae SOLO da questi domini ufficiali. Nessuna lista di terzi.
+
+publishers:
+  rai:
+    name: "RaiPlay"
+    official_site: "https://www.raiplay.it"
+    live_page: "https://www.raiplay.it/dirette-tv.html"
+    epg_page: "https://www.raiplay.it/guida-tv.html"
+    # Entry-point stabile: il relinker restituisce un redirect 302 verso
+    # l'URL Akamai tokenizzato (effimero). In playlist va l'URL relinker,
+    # non quello tokenizzato: così la playlist resta valida per mesi.
+    relinker: "https://mediapolis.rai.it/relinker/relinkerServlet.htm"
+    relinker_params:
+      output: "45"               # HLS web (720p, massima compatibilità)
+      forceUserAgent: "raiplayappletv.m3u8"
+    radio_base: "https://icestreaming.rai.it"
+
+  mediaset:
+    name: "Mediaset Infinity"
+    official_site: "https://www.mediasetplay.mediaset.it"
+    live_page: "https://www.mediasetplay.mediaset.it/dirette-tv"
+    epg_page: "https://www.mediasetplay.mediaset.it/guida-tv"
+    # Pattern CDN pubblico e stabile (nessun token nel path):
+    # https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel({code})/index.m3u8
+    cdn_template: "https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel({code})/index.m3u8"
+    cdn_fallback_template: "https://live02-seg.msf.cdn.mediaset.net/live/ch-{code}/{code}-clr.isml/index.m3u8"
+
+  discovery:
+    name: "Warner Bros. Discovery Italia"
+    official_site: "https://www.discoveryplus.it"
+    live_page: "https://www.discoveryplus.it/dirette-tv"
+    # Canali: Nove, Real Time, DMAX, Food Network, Giallo, Focus, HGTV
+    # L'adapter discovery estrae l'HLS dal player ufficiale (JSON-LD / video src).
+
+  la7:
+    name: "La7"
+    official_site: "https://www.la7.it"
+    live_page: "https://www.la7.it/dirette-tv"
+    # L'adapter discovery estrae l'HLS dal player ufficiale La7.
+
+  tv2000:
+    name: "TV2000"
+    official_site: "https://www.tv2000.it"
+    live_page: "https://www.tv2000.it/dirette-tv"
+
+  radio:
+    name: "Radio italiane (Icecast/HLS ufficiali)"
+    # Ogni radio dichiara il proprio endpoint ufficiale nella scheda canale.
+    # L'adapter radio valida l'endpoint e lo inserisce in playlist.

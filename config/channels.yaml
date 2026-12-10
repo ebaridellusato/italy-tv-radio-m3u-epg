@@ -1,0 +1,463 @@
+# ============================================================
+#  Canali TV e Radio italiani in chiaro — ordine LCN classico
+# ============================================================
+# Regole:
+#  - lcn: numero di canale del digitale terrestre (Agcom). Modificabile.
+#  - tvg_id: deve coincidere con <channel id="..."> nel file XMLTV.
+#  - source_id: identificativo STABILE presso l'editore
+#      Rai      -> "cont" del relinker RaiPlay (es. 2606803 = Rai 1)
+#      Mediaset -> codice canale CDN (r4, c5, i1, lb, ...)
+#      Radio    -> URL Icecast/HLS ufficiale dichiarato dall'emittente
+#      Altri    -> pagina ufficiale della diretta (l'adapter estrae l'HLS)
+#  - Il nome in playlist viene generato come: "{lcn:03d} - {name}"
+#  - I loghi sono URL ufficiali degli editori / CDN pubbliche dei loghi.
+#    Se un logo non carica, il player mostra il nome: nessun blocco.
+#
+# NOTA LEGALE: solo flussi pubblici in chiaro degli editori.
+# Nessun contenuto a pagamento, nessuna misura anti-copia aggirata.
+# ============================================================
+
+channels:
+  # ---------------- TV — Rai (LCN 1-3, 21, 23-25, 29-34, 58) ----------------
+  - lcn: 1
+    name: "Rai 1"
+    tvg_id: "Rai1.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "2606803"
+    category: "Generale"
+    logo: "https://www.raiplay.it/documents/20182/0/Rai1.png"
+
+  - lcn: 2
+    name: "Rai 2"
+    tvg_id: "Rai2.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "2606804"
+    category: "Generale"
+    logo: "https://www.raiplay.it/documents/20182/0/Rai2.png"
+
+  - lcn: 3
+    name: "Rai 3"
+    tvg_id: "Rai3.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "2606805"
+    category: "Generale"
+    logo: "https://www.raiplay.it/documents/20182/0/Rai3.png"
+
+  - lcn: 21
+    name: "Rai 4"
+    tvg_id: "Rai4.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "746966"
+    category: "Cinema"
+
+  - lcn: 23
+    name: "Rai 5"
+    tvg_id: "Rai5.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "395276"
+    category: "Documentari"
+
+  - lcn: 24
+    name: "Rai Movie"
+    tvg_id: "RaiMovie.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "2606812"
+    category: "Cinema"
+
+  - lcn: 25
+    name: "Rai Premium"
+    tvg_id: "RaiPremium.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "2606813"
+    category: "Serie TV"
+
+  - lcn: 29
+    name: "Rai Gulp"
+    tvg_id: "RaiGulp.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "2606810"
+    category: "Bambini"
+
+  - lcn: 30
+    name: "Rai Yoyo"
+    tvg_id: "RaiYoyo.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "2606811"
+    category: "Bambini"
+
+  - lcn: 31
+    name: "Rai News 24"
+    tvg_id: "RaiNews24.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "2606806"
+    category: "News"
+
+  - lcn: 33
+    name: "Rai Storia"
+    tvg_id: "RaiStoria.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "2606814"
+    category: "Documentari"
+
+  - lcn: 34
+    name: "Rai Cultura"
+    tvg_id: "RaiCultura.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "2606815"
+    category: "Documentari"
+
+  - lcn: 58
+    name: "Rai Sport"
+    tvg_id: "RaiSport.it"
+    publisher: rai
+    adapter: rai_relinker
+    source_id: "2606807"
+    category: "Sport"
+
+  # ---------------- TV — Mediaset (LCN 4-6, 20, 22, 27, 36-40) ----------------
+  - lcn: 4
+    name: "Rete 4"
+    tvg_id: "Rete4.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "r4"
+    category: "Generale"
+
+  - lcn: 5
+    name: "Canale 5"
+    tvg_id: "Canale5.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "c5"
+    category: "Generale"
+
+  - lcn: 6
+    name: "Italia 1"
+    tvg_id: "Italia1.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "i1"
+    category: "Generale"
+
+  - lcn: 20
+    name: "Mediaset 20"
+    tvg_id: "Mediaset20.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "lb"
+    category: "Generale"
+
+  - lcn: 22
+    name: "Iris"
+    tvg_id: "Iris.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "iris"
+    category: "Cinema"
+
+  - lcn: 27
+    name: "27 Twentyseven"
+    tvg_id: "Twentyseven.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "27"
+    category: "Cinema"
+
+  - lcn: 36
+    name: "La5"
+    tvg_id: "La5.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "la5"
+    category: "Intrattenimento"
+
+  - lcn: 37
+    name: "Cine34"
+    tvg_id: "Cine34.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "cine34"
+    category: "Cinema"
+
+  - lcn: 38
+    name: "Top Crime"
+    tvg_id: "TopCrime.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "topcrime"
+    category: "Serie TV"
+
+  - lcn: 39
+    name: "Boing"
+    tvg_id: "Boing.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "boing"
+    category: "Bambini"
+
+  - lcn: 40
+    name: "Cartoonito"
+    tvg_id: "Cartoonito.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "cartoonito"
+    category: "Bambini"
+
+  - lcn: 45
+    name: "Tgcom24"
+    tvg_id: "Tgcom24.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "tgcom24"
+    category: "News"
+
+  - lcn: 46
+    name: "Mediaset Extra"
+    tvg_id: "MediasetExtra.it"
+    publisher: mediaset
+    adapter: mediaset_cdn
+    source_id: "extra"
+    category: "Intrattenimento"
+
+  # ---------------- TV — Altri editori (adapter discovery) ----------------
+  - lcn: 7
+    name: "La7"
+    tvg_id: "La7.it"
+    publisher: la7
+    adapter: discovery
+    source_id: "https://www.la7.it/dirette-tv"
+    category: "Generale"
+
+  - lcn: 8
+    name: "TV8"
+    tvg_id: "TV8.it"
+    publisher: discovery
+    adapter: discovery
+    source_id: "https://www.discoveryplus.it/dirette-tv/tv8"
+    category: "Generale"
+
+  - lcn: 9
+    name: "Nove"
+    tvg_id: "Nove.it"
+    publisher: discovery
+    adapter: discovery
+    source_id: "https://www.discoveryplus.it/dirette-tv/nove"
+    category: "Generale"
+
+  - lcn: 26
+    name: "Cielo"
+    tvg_id: "Cielo.it"
+    publisher: discovery
+    adapter: discovery
+    source_id: "https://www.discoveryplus.it/dirette-tv/cielo"
+    category: "Generale"
+
+  - lcn: 28
+    name: "TV2000"
+    tvg_id: "TV2000.it"
+    publisher: tv2000
+    adapter: discovery
+    source_id: "https://www.tv2000.it/dirette-tv"
+    category: "Generale"
+
+  - lcn: 31
+    name: "Real Time"
+    tvg_id: "RealTime.it"
+    publisher: discovery
+    adapter: discovery
+    source_id: "https://www.discoveryplus.it/dirette-tv/real-time"
+    category: "Intrattenimento"
+
+  - lcn: 52
+    name: "DMAX"
+    tvg_id: "DMAX.it"
+    publisher: discovery
+    adapter: discovery
+    source_id: "https://www.discoveryplus.it/dirette-tv/dmax"
+    category: "Documentari"
+
+  - lcn: 33
+    name: "Food Network"
+    tvg_id: "FoodNetwork.it"
+    publisher: discovery
+    adapter: discovery
+    source_id: "https://www.discoveryplus.it/dirette-tv/food-network"
+    category: "Cucina"
+
+  - lcn: 35
+    name: "Giallo"
+    tvg_id: "Giallo.it"
+    publisher: discovery
+    adapter: discovery
+    source_id: "https://www.discoveryplus.it/dirette-tv/giallo"
+    category: "Serie TV"
+
+  - lcn: 41
+    name: "Focus"
+    tvg_id: "Focus.it"
+    publisher: discovery
+    adapter: discovery
+    source_id: "https://www.discoveryplus.it/dirette-tv/focus"
+    category: "Documentari"
+
+  # ---------------- Radio (LCN 101+) ----------------
+  - lcn: 101
+    name: "Rai Radio 1"
+    tvg_id: "RaiRadio1.it"
+    publisher: rai
+    adapter: radio
+    source_id: "https://icestreaming.rai.it/raiuno.mp3"
+    category: "Radio - Generale"
+
+  - lcn: 102
+    name: "Rai Radio 2"
+    tvg_id: "RaiRadio2.it"
+    publisher: rai
+    adapter: radio
+    source_id: "https://icestreaming.rai.it/raidue.mp3"
+    category: "Radio - Generale"
+
+  - lcn: 103
+    name: "Rai Radio 3"
+    tvg_id: "RaiRadio3.it"
+    publisher: rai
+    adapter: radio
+    source_id: "https://icestreaming.rai.it/raitre.mp3"
+    category: "Radio - Cultura"
+
+  - lcn: 104
+    name: "Rai Radio Live"
+    tvg_id: "RaiRadioLive.it"
+    publisher: rai
+    adapter: radio
+    source_id: "https://icestreaming.rai.it/raiLive.mp3"
+    category: "Radio - Musica"
+
+  - lcn: 105
+    name: "Rai Radio Classica"
+    tvg_id: "RaiRadioClassica.it"
+    publisher: rai
+    adapter: radio
+    source_id: "https://icestreaming.rai.it/raiclassica.mp3"
+    category: "Radio - Classica"
+
+  - lcn: 107
+    name: "Radio 105"
+    tvg_id: "Radio105.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://icecast.unitedradio.it/Radio105.mp3"
+    category: "Radio - Musica"
+
+  - lcn: 108
+    name: "R101"
+    tvg_id: "R101.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://icecast.unitedradio.it/r101_mp3"
+    category: "Radio - Musica"
+
+  - lcn: 109
+    name: "Virgin Radio"
+    tvg_id: "VirginRadio.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://icecast.unitedradio.it/Virgin.mp3"
+    category: "Radio - Rock"
+
+  - lcn: 110
+    name: "Radio Monte Carlo"
+    tvg_id: "RadioMonteCarlo.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://icecast.unitedradio.it/RMC.mp3"
+    category: "Radio - Musica"
+
+  - lcn: 111
+    name: "Radio Norba"
+    tvg_id: "RadioNorba.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://streaming.radionorba.it/norba.mp3"
+    category: "Radio - Musica"
+
+  - lcn: 112
+    name: "Radio Deejay"
+    tvg_id: "RadioDeejay.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8"
+    category: "Radio - Musica"
+
+  - lcn: 113
+    name: "Radio Capital"
+    tvg_id: "RadioCapital.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://streamcdng18-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/play1.m3u8"
+    category: "Radio - Musica"
+
+  - lcn: 114
+    name: "m2o"
+    tvg_id: "m2o.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/play1.m3u8"
+    category: "Radio - Dance"
+
+  - lcn: 115
+    name: "Radio Italia"
+    tvg_id: "RadioItalia.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://icecast.unitedradio.it/RadioItalia.mp3"
+    category: "Radio - Musica"
+
+  - lcn: 116
+    name: "RTL 102.5"
+    tvg_id: "RTL1025.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist.m3u8"
+    category: "Radio - Musica"
+
+  - lcn: 117
+    name: "Radio Kiss Kiss Italia"
+    tvg_id: "RadioKissKiss.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8"
+    category: "Radio - Musica"
+
+  - lcn: 118
+    name: "RDS (Radio Dimensione Suono)"
+    tvg_id: "RadioDSR.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://stream.rds.it/rds.mp3"
+    category: "Radio - Musica"
+
+  - lcn: 119
+    name: "Radio 24"
+    tvg_id: "Radio24.it"
+    publisher: radio
+    adapter: radio
+    source_id: "https://italia8.streamonkey.net/radio24/live.m3u8"
+    category: "Radio - News"
+
+# NOTA: alcuni LCN possono variare per regione/mux (Agcom).
+# La playlist è ordinata per LCN crescente; i duplicati (es. 31/33 usati
+# da più mux) vengono mantenuti entrambi e ordinati per nome.
+# Per aggiungere un canale: copia un blocco, cambia lcn/nome/source_id.

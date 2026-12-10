@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE tv SYSTEM "xmltv.dtd">
+<tv generator-info-name="italy-tv-radio-m3u-epg 1.0 (ebaridellusato)" source-info-name="RaiPlay / Mediaset Infinity (ufficiali)">
+  <channel id="Rai1.it">
+    <display-name lang="it">Rai 1</display-name>
+    <icon src="https://www.raiplay.it/documents/20182/0/Rai1.png"/>
+    <url/>
+  </channel>
+  <channel id="Rai2.it">
+    <display-name lang="it">Rai 2</display-name>
+    <icon src="https://www.raiplay.it/documents/20182/0/Rai2.png"/>
+    <url/>
+  </channel>
+  <channel id="Rai3.it">
+    <display-name lang="it">Rai 3</display-name>
+    <icon src="https://www.raiplay.it/documents/20182/0/Rai3.png"/>
+    <url/>
+  </channel>
+  <channel id="Rai4.it">
+    <display-name lang="it">Rai 4</display-name>
+    <url/>
+  </channel>
+  <channel id="Rai5.it">
+    <display-name lang="it">Rai 5</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiMovie.it">
+    <display-name lang="it">Rai Movie</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiPremium.it">
+    <display-name lang="it">Rai Premium</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiGulp.it">
+    <display-name lang="it">Rai Gulp</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiYoyo.it">
+    <display-name lang="it">Rai Yoyo</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiNews24.it">
+    <display-name lang="it">Rai News 24</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiStoria.it">
+    <display-name lang="it">Rai Storia</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiCultura.it">
+    <display-name lang="it">Rai Cultura</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiSport.it">
+    <display-name lang="it">Rai Sport</display-name>
+    <url/>
+  </channel>
+  <channel id="Rete4.it">
+    <display-name lang="it">Rete 4</display-name>
+    <url/>
+  </channel>
+  <channel id="Canale5.it">
+    <display-name lang="it">Canale 5</display-name>
+    <url/>
+  </channel>
+  <channel id="Italia1.it">
+    <display-name lang="it">Italia 1</display-name>
+    <url/>
+  </channel>
+  <channel id="Mediaset20.it">
+    <display-name lang="it">Mediaset 20</display-name>
+    <url/>
+  </channel>
+  <channel id="Iris.it">
+    <display-name lang="it">Iris</display-name>
+    <url/>
+  </channel>
+  <channel id="Twentyseven.it">
+    <display-name lang="it">27 Twentyseven</display-name>
+    <url/>
+  </channel>
+  <channel id="La5.it">
+    <display-name lang="it">La5</display-name>
+    <url/>
+  </channel>
+  <channel id="Cine34.it">
+    <display-name lang="it">Cine34</display-name>
+    <url/>
+  </channel>
+  <channel id="TopCrime.it">
+    <display-name lang="it">Top Crime</display-name>
+    <url/>
+  </channel>
+  <channel id="Boing.it">
+    <display-name lang="it">Boing</display-name>
+    <url/>
+  </channel>
+  <channel id="Cartoonito.it">
+    <display-name lang="it">Cartoonito</display-name>
+    <url/>
+  </channel>
+  <channel id="Tgcom24.it">
+    <display-name lang="it">Tgcom24</display-name>
+    <url/>
+  </channel>
+  <channel id="MediasetExtra.it">
+    <display-name lang="it">Mediaset Extra</display-name>
+    <url/>
+  </channel>
+  <channel id="La7.it">
+    <display-name lang="it">La7</display-name>
+    <url/>
+  </channel>
+  <channel id="TV8.it">
+    <display-name lang="it">TV8</display-name>
+    <url/>
+  </channel>
+  <channel id="Nove.it">
+    <display-name lang="it">Nove</display-name>
+    <url/>
+  </channel>
+  <channel id="Cielo.it">
+    <display-name lang="it">Cielo</display-name>
+    <url/>
+  </channel>
+  <channel id="TV2000.it">
+    <display-name lang="it">TV2000</display-name>
+    <url/>
+  </channel>
+  <channel id="RealTime.it">
+    <display-name lang="it">Real Time</display-name>
+    <url/>
+  </channel>
+  <channel id="DMAX.it">
+    <display-name lang="it">DMAX</display-name>
+    <url/>
+  </channel>
+  <channel id="FoodNetwork.it">
+    <display-name lang="it">Food Network</display-name>
+    <url/>
+  </channel>
+  <channel id="Giallo.it">
+    <display-name lang="it">Giallo</display-name>
+    <url/>
+  </channel>
+  <channel id="Focus.it">
+    <display-name lang="it">Focus</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiRadio1.it">
+    <display-name lang="it">Rai Radio 1</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiRadio2.it">
+    <display-name lang="it">Rai Radio 2</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiRadio3.it">
+    <display-name lang="it">Rai Radio 3</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiRadioLive.it">
+    <display-name lang="it">Rai Radio Live</display-name>
+    <url/>
+  </channel>
+  <channel id="RaiRadioClassica.it">
+    <display-name lang="it">Rai Radio Classica</display-name>
+    <url/>
+  </channel>
+  <channel id="Radio105.it">
+    <display-name lang="it">Radio 105</display-name>
+    <url/>
+  </channel>
+  <channel id="R101.it">
+    <display-name lang="it">R101</display-name>
+    <url/>
+  </channel>
+  <channel id="VirginRadio.it">
+    <display-name lang="it">Virgin Radio</display-name>
+    <url/>
+  </channel>
+  <channel id="RadioMonteCarlo.it">
+    <display-name lang="it">Radio Monte Carlo</display-name>
+    <url/>
+  </channel>
+  <channel id="RadioNorba.it">
+    <display-name lang="it">Radio Norba</display-name>
+    <url/>
+  </channel>
+  <channel id="RadioDeejay.it">
+    <display-name lang="it">Radio Deejay</display-name>
+    <url/>
+  </channel>
+  <channel id="RadioCapital.it">
+    <display-name lang="it">Radio Capital</display-name>
+    <url/>
+  </channel>
+  <channel id="m2o.it">
+    <display-name lang="it">m2o</display-name>
+    <url/>
+  </channel>
+  <channel id="RadioItalia.it">
+    <display-name lang="it">Radio Italia</display-name>
+    <url/>
+  </channel>
+  <channel id="RTL1025.it">
+    <display-name lang="it">RTL 102.5</display-name>
+    <url/>
+  </channel>
+  <channel id="RadioKissKiss.it">
+    <display-name lang="it">Radio Kiss Kiss Italia</display-name>
+    <url/>
+  </channel>
+  <channel id="RadioDSR.it">
+    <display-name lang="it">Radio Dimensione Suono Roma</display-name>
+    <url/>
+  </channel>
+  <channel id="Radio24.it">
+    <display-name lang="it">Radio 24</display-name>
+    <url/>
+  </channel>
+</tv>

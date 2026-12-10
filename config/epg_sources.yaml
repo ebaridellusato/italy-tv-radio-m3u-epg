@@ -1,0 +1,39 @@
+# Sorgenti EPG (Guida TV) — solo pagine/API ufficiali degli editori
+# L'ordine è la priorità di fallback: se una sorgente non risponde,
+# viene tenuta l'ultima guida valida in cache (mai una guida vuota).
+
+sources:
+  - id: raiplay
+    publisher: rai
+    type: html_json
+    url: "https://www.raiplay.it/guida-tv.html"
+    days: 3
+    enabled: true
+    note: "Parsing del JSON incorporato nella pagina guida ufficiale RaiPlay"
+
+  - id: mediaset
+    publisher: mediaset
+    type: html_json
+    url: "https://www.mediasetplay.mediaset.it/guida-tv"
+    days: 3
+    enabled: true
+    note: "Parsing del JSON incorporato nella pagina guida ufficiale Mediaset Infinity"
+
+  - id: discovery
+    publisher: discovery
+    type: html_json
+    url: "https://www.discoveryplus.it/guida-tv"
+    days: 2
+    enabled: true
+
+  - id: la7
+    publisher: la7
+    type: html_json
+    url: "https://www.la7.it/guida-tv"
+    days: 2
+    enabled: true
+
+timezone: "Europe/Rome"
+output_format: "xmltv"
+# tvg-shift per player che lo richiedono (es. -1 per compensare l'ora legale)
+tvg_shift: 0

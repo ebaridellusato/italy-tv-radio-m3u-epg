@@ -1,0 +1,442 @@
+{
+  "generated_at_utc": "2026-12-10T13:05:57+00:00",
+  "channels_total": 54,
+  "channels_validated": 0,
+  "channels_unvalidated": 54,
+  "programmes_total": 0,
+  "channels": [
+    {
+      "lcn": 1,
+      "name": "Rai 1",
+      "tvg_id": "Rai1.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 2,
+      "name": "Rai 2",
+      "tvg_id": "Rai2.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 3,
+      "name": "Rai 3",
+      "tvg_id": "Rai3.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 4,
+      "name": "Rete 4",
+      "tvg_id": "Rete4.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 5,
+      "name": "Canale 5",
+      "tvg_id": "Canale5.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 6,
+      "name": "Italia 1",
+      "tvg_id": "Italia1.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 7,
+      "name": "La7",
+      "tvg_id": "La7.it",
+      "publisher": "la7",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 8,
+      "name": "TV8",
+      "tvg_id": "TV8.it",
+      "publisher": "discovery",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 9,
+      "name": "Nove",
+      "tvg_id": "Nove.it",
+      "publisher": "discovery",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 20,
+      "name": "Mediaset 20",
+      "tvg_id": "Mediaset20.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 21,
+      "name": "Rai 4",
+      "tvg_id": "Rai4.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 22,
+      "name": "Iris",
+      "tvg_id": "Iris.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 23,
+      "name": "Rai 5",
+      "tvg_id": "Rai5.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 24,
+      "name": "Rai Movie",
+      "tvg_id": "RaiMovie.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 25,
+      "name": "Rai Premium",
+      "tvg_id": "RaiPremium.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 26,
+      "name": "Cielo",
+      "tvg_id": "Cielo.it",
+      "publisher": "discovery",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 27,
+      "name": "27 Twentyseven",
+      "tvg_id": "Twentyseven.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 28,
+      "name": "TV2000",
+      "tvg_id": "TV2000.it",
+      "publisher": "tv2000",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 29,
+      "name": "Rai Gulp",
+      "tvg_id": "RaiGulp.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 30,
+      "name": "Rai Yoyo",
+      "tvg_id": "RaiYoyo.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 31,
+      "name": "Rai News 24",
+      "tvg_id": "RaiNews24.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 31,
+      "name": "Real Time",
+      "tvg_id": "RealTime.it",
+      "publisher": "discovery",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 33,
+      "name": "Rai Storia",
+      "tvg_id": "RaiStoria.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 33,
+      "name": "Food Network",
+      "tvg_id": "FoodNetwork.it",
+      "publisher": "discovery",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 34,
+      "name": "Rai Cultura",
+      "tvg_id": "RaiCultura.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 35,
+      "name": "Giallo",
+      "tvg_id": "Giallo.it",
+      "publisher": "discovery",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 36,
+      "name": "La5",
+      "tvg_id": "La5.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 37,
+      "name": "Cine34",
+      "tvg_id": "Cine34.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 38,
+      "name": "Top Crime",
+      "tvg_id": "TopCrime.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 39,
+      "name": "Boing",
+      "tvg_id": "Boing.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 40,
+      "name": "Cartoonito",
+      "tvg_id": "Cartoonito.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 41,
+      "name": "Focus",
+      "tvg_id": "Focus.it",
+      "publisher": "discovery",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 45,
+      "name": "Tgcom24",
+      "tvg_id": "Tgcom24.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 46,
+      "name": "Mediaset Extra",
+      "tvg_id": "MediasetExtra.it",
+      "publisher": "mediaset",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 52,
+      "name": "DMAX",
+      "tvg_id": "DMAX.it",
+      "publisher": "discovery",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 58,
+      "name": "Rai Sport",
+      "tvg_id": "RaiSport.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 101,
+      "name": "Rai Radio 1",
+      "tvg_id": "RaiRadio1.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 102,
+      "name": "Rai Radio 2",
+      "tvg_id": "RaiRadio2.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 103,
+      "name": "Rai Radio 3",
+      "tvg_id": "RaiRadio3.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 104,
+      "name": "Rai Radio Live",
+      "tvg_id": "RaiRadioLive.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 105,
+      "name": "Rai Radio Classica",
+      "tvg_id": "RaiRadioClassica.it",
+      "publisher": "rai",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 107,
+      "name": "Radio 105",
+      "tvg_id": "Radio105.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 108,
+      "name": "R101",
+      "tvg_id": "R101.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 109,
+      "name": "Virgin Radio",
+      "tvg_id": "VirginRadio.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 110,
+      "name": "Radio Monte Carlo",
+      "tvg_id": "RadioMonteCarlo.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 111,
+      "name": "Radio Norba",
+      "tvg_id": "RadioNorba.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 112,
+      "name": "Radio Deejay",
+      "tvg_id": "RadioDeejay.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 113,
+      "name": "Radio Capital",
+      "tvg_id": "RadioCapital.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 114,
+      "name": "m2o",
+      "tvg_id": "m2o.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 115,
+      "name": "Radio Italia",
+      "tvg_id": "RadioItalia.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 116,
+      "name": "RTL 102.5",
+      "tvg_id": "RTL1025.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 117,
+      "name": "Radio Kiss Kiss Italia",
+      "tvg_id": "RadioKissKiss.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 118,
+      "name": "RDS (Radio Dimensione Suono)",
+      "tvg_id": "RadioDSR.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    },
+    {
+      "lcn": 119,
+      "name": "Radio 24",
+      "tvg_id": "Radio24.it",
+      "publisher": "radio",
+      "validated": false,
+      "detail": "offline"
+    }
+  ],
+  "notes": []
+}
