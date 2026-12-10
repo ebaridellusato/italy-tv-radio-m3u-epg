@@ -1,89 +1,115 @@
 #EXTM3U url-tvg="https://ebaridellusato.github.io/italy-tv-radio-m3u-epg/italy.xmltv.xml" x-tvg-url="https://ebaridellusato.github.io/italy-tv-radio-m3u-epg/italy.xmltv.xml"
 #PLAYLIST: Italia TV e Radio in chiaro - ebaridellusato/italy-tv-radio-m3u-epg
 
-#EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1" tvg-logo="https://www.raiplay.it/documents/20182/0/Rai1.png" tvg-chno="1" group-title="Generale",001 - Rai 1
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="Rai1.it" tvg-name="Rai 1" tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473661951374Logo-Rai1.png" tvg-chno="1" group-title="Generale" user-agent="raiplayappletv",001 - Rai 1
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=7&forceUserAgent=raiplayappletv
 
-#EXTINF:-1 tvg-id="Rai2.it" tvg-name="Rai 2" tvg-logo="https://www.raiplay.it/documents/20182/0/Rai2.png" tvg-chno="2" group-title="Generale",002 - Rai 2
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606804&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="Rai2.it" tvg-name="Rai 2" tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473662585214Logo-Rai2.png" tvg-chno="2" group-title="Generale" user-agent="raiplayappletv",002 - Rai 2
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606804&output=7&forceUserAgent=raiplayappletv
 
-#EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3" tvg-logo="https://www.raiplay.it/documents/20182/0/Rai3.png" tvg-chno="3" group-title="Generale",003 - Rai 3
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606805&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3" tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473662801274Logo-Rai3.png" tvg-chno="3" group-title="Generale" user-agent="raiplayappletv",003 - Rai 3
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606805&output=7&forceUserAgent=raiplayappletv
 
-#EXTINF:-1 tvg-id="Rete4.it" tvg-name="Rete 4" tvg-chno="4" group-title="Generale",004 - Rete 4
+#EXTINF:-1 tvg-id="Rete4.it" tvg-name="Rete 4" tvg-chno="4" group-title="Generale" user-agent="Mozilla/5.0",004 - Rete 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(r4)/index.m3u8
 
-#EXTINF:-1 tvg-id="Canale5.it" tvg-name="Canale 5" tvg-chno="5" group-title="Generale",005 - Canale 5
+#EXTINF:-1 tvg-id="Canale5.it" tvg-name="Canale 5" tvg-chno="5" group-title="Generale" user-agent="Mozilla/5.0",005 - Canale 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(c5)/index.m3u8
 
-#EXTINF:-1 tvg-id="Italia1.it" tvg-name="Italia 1" tvg-chno="6" group-title="Generale",006 - Italia 1
+#EXTINF:-1 tvg-id="Italia1.it" tvg-name="Italia 1" tvg-chno="6" group-title="Generale" user-agent="Mozilla/5.0",006 - Italia 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(i1)/index.m3u8
 
 #EXTINF:-1 tvg-id="La7.it" tvg-name="La7" tvg-chno="7" group-title="Generale",007 - La7
 https://d15umi5iaezxgx.cloudfront.net/LA7/DRM/HLS/Live.m3u8
 
-#EXTINF:-1 tvg-id="Mediaset20.it" tvg-name="Mediaset 20" tvg-chno="20" group-title="Generale",020 - Mediaset 20
+#EXTINF:-1 tvg-id="Mediaset20.it" tvg-name="Mediaset 20" tvg-chno="20" group-title="Generale" user-agent="Mozilla/5.0",020 - Mediaset 20
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(lb)/index.m3u8
 
-#EXTINF:-1 tvg-id="Rai4.it" tvg-name="Rai 4" tvg-chno="21" group-title="Cinema",021 - Rai 4
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="Rai4.it" tvg-name="Rai 4" tvg-logo="https://www.raiplay.it/dl/img/2016/09/1473662992107Logo-Rai4.png" tvg-chno="21" group-title="Cinema" user-agent="raiplayappletv",021 - Rai 4
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746966&output=7&forceUserAgent=raiplayappletv
 
-#EXTINF:-1 tvg-id="Iris.it" tvg-name="Iris" tvg-chno="22" group-title="Cinema",022 - Iris
+#EXTINF:-1 tvg-id="Iris.it" tvg-name="Iris" tvg-chno="22" group-title="Cinema" user-agent="Mozilla/5.0",022 - Iris
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(iris)/index.m3u8
 
-#EXTINF:-1 tvg-id="Rai5.it" tvg-name="Rai 5" tvg-chno="23" group-title="Documentari",023 - Rai 5
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="Rai5.it" tvg-name="Rai 5" tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637322377457_logo-rai5.png" tvg-chno="23" group-title="Documentari" user-agent="raiplayappletv",023 - Rai 5
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=395276&output=7&forceUserAgent=raiplayappletv
 
-#EXTINF:-1 tvg-id="RaiMovie.it" tvg-name="Rai Movie" tvg-chno="24" group-title="Cinema",024 - Rai Movie
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606812&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="RaiMovie.it" tvg-name="Rai Movie" tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637309933509_1579882457761_rai-movie.png" tvg-chno="24" group-title="Cinema" user-agent="raiplayappletv",024 - Rai Movie
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606812&output=7&forceUserAgent=raiplayappletv
 
-#EXTINF:-1 tvg-id="RaiPremium.it" tvg-name="Rai Premium" tvg-chno="25" group-title="Serie TV",025 - Rai Premium
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606813&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="RaiPremium.it" tvg-name="Rai Premium" tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637309566388_1579882215002_rai-premium.png" tvg-chno="25" group-title="Serie TV" user-agent="raiplayappletv",025 - Rai Premium
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606813&output=7&forceUserAgent=raiplayappletv
 
-#EXTINF:-1 tvg-id="Twentyseven.it" tvg-name="27 Twentyseven" tvg-chno="27" group-title="Cinema",027 - 27 Twentyseven
+#EXTINF:-1 tvg-id="Twentyseven.it" tvg-name="27 Twentyseven" tvg-chno="27" group-title="Cinema" user-agent="Mozilla/5.0",027 - 27 Twentyseven
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(27)/index.m3u8
 
 #EXTINF:-1 tvg-id="TV2000.it" tvg-name="TV2000" tvg-chno="28" group-title="Generale",028 - TV2000
 https://www.play2000.it/play/live/1
 
-#EXTINF:-1 tvg-id="RaiGulp.it" tvg-name="Rai Gulp" tvg-chno="29" group-title="Bambini",029 - Rai Gulp
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606810&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="RaiGulp.it" tvg-name="Rai Gulp" tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637310352874_1579882960255_rai-gulp.png" tvg-chno="29" group-title="Bambini" user-agent="raiplayappletv",029 - Rai Gulp
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606810&output=7&forceUserAgent=raiplayappletv
 
-#EXTINF:-1 tvg-id="RaiYoyo.it" tvg-name="Rai Yoyo" tvg-chno="30" group-title="Bambini",030 - Rai Yoyo
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606811&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="RaiYoyo.it" tvg-name="Rai Yoyo" tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637309909658_1579882398754_rai-yoyo.png" tvg-chno="30" group-title="Bambini" user-agent="raiplayappletv",030 - Rai Yoyo
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606811&output=7&forceUserAgent=raiplayappletv
 
-#EXTINF:-1 tvg-id="RaiNews24.it" tvg-name="Rai News 24" tvg-chno="31" group-title="News",031 - Rai News 24
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606806&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="RaiNews24.it" tvg-name="Rai News 24" tvg-logo="https://www.raiplay.it/dl/img/2016/07/1468515028111Rainews24-logo.png" tvg-chno="31" group-title="News" user-agent="raiplayappletv",031 - Rai News 24
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606806&output=7&forceUserAgent=raiplayappletv
 
-#EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" tvg-chno="33" group-title="Documentari",033 - Rai Storia
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606814&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="RaiStoria.it" tvg-name="Rai Storia" tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637309830740_1579882284354_rai-storia.png" tvg-chno="33" group-title="Documentari" user-agent="raiplayappletv",033 - Rai Storia
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606814&output=7&forceUserAgent=raiplayappletv
 
-#EXTINF:-1 tvg-id="RaiCultura.it" tvg-name="Rai Cultura" tvg-chno="34" group-title="Documentari",034 - Rai Cultura
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606815&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="RaiCultura.it" tvg-name="Rai Cultura" tvg-chno="34" group-title="Documentari" user-agent="raiplayappletv",034 - Rai Cultura
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606815&output=7&forceUserAgent=raiplayappletv
 
-#EXTINF:-1 tvg-id="La5.it" tvg-name="La5" tvg-chno="36" group-title="Intrattenimento",036 - La5
+#EXTINF:-1 tvg-id="La5.it" tvg-name="La5" tvg-chno="36" group-title="Intrattenimento" user-agent="Mozilla/5.0",036 - La5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(la5)/index.m3u8
 
-#EXTINF:-1 tvg-id="Cine34.it" tvg-name="Cine34" tvg-chno="37" group-title="Cinema",037 - Cine34
+#EXTINF:-1 tvg-id="Cine34.it" tvg-name="Cine34" tvg-chno="37" group-title="Cinema" user-agent="Mozilla/5.0",037 - Cine34
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(cine34)/index.m3u8
 
-#EXTINF:-1 tvg-id="TopCrime.it" tvg-name="Top Crime" tvg-chno="38" group-title="Serie TV",038 - Top Crime
+#EXTINF:-1 tvg-id="TopCrime.it" tvg-name="Top Crime" tvg-chno="38" group-title="Serie TV" user-agent="Mozilla/5.0",038 - Top Crime
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(topcrime)/index.m3u8
 
-#EXTINF:-1 tvg-id="Boing.it" tvg-name="Boing" tvg-chno="39" group-title="Bambini",039 - Boing
+#EXTINF:-1 tvg-id="Boing.it" tvg-name="Boing" tvg-chno="39" group-title="Bambini" user-agent="Mozilla/5.0",039 - Boing
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(boing)/index.m3u8
 
-#EXTINF:-1 tvg-id="Cartoonito.it" tvg-name="Cartoonito" tvg-chno="40" group-title="Bambini",040 - Cartoonito
+#EXTINF:-1 tvg-id="Cartoonito.it" tvg-name="Cartoonito" tvg-chno="40" group-title="Bambini" user-agent="Mozilla/5.0",040 - Cartoonito
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(cartoonito)/index.m3u8
 
-#EXTINF:-1 tvg-id="Tgcom24.it" tvg-name="Tgcom24" tvg-chno="45" group-title="News",045 - Tgcom24
+#EXTINF:-1 tvg-id="Tgcom24.it" tvg-name="Tgcom24" tvg-chno="45" group-title="News" user-agent="Mozilla/5.0",045 - Tgcom24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(tgcom24)/index.m3u8
 
-#EXTINF:-1 tvg-id="MediasetExtra.it" tvg-name="Mediaset Extra" tvg-chno="46" group-title="Intrattenimento",046 - Mediaset Extra
+#EXTINF:-1 tvg-id="MediasetExtra.it" tvg-name="Mediaset Extra" tvg-chno="46" group-title="Intrattenimento" user-agent="Mozilla/5.0",046 - Mediaset Extra
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(extra)/index.m3u8
 
-#EXTINF:-1 tvg-id="RaiSport.it" tvg-name="Rai Sport" tvg-chno="58" group-title="Sport",058 - Rai Sport
-https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606807&output=45&forceUserAgent=raiplayappletv.m3u8
+#EXTINF:-1 tvg-id="RaiSport.it" tvg-name="Rai Sport" tvg-logo="https://www.raiplay.it/dl/img/2021/11/19/1637310367694_1579883330343_rai-sport.png" tvg-chno="58" group-title="Sport" user-agent="raiplayappletv",058 - Rai Sport
+#EXTVLCOPT:http-user-agent=raiplayappletv
+https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606807&output=7&forceUserAgent=raiplayappletv
 
 #EXTINF:-1 tvg-id="RaiRadio1.it" tvg-name="Rai Radio 1" tvg-chno="101" group-title="Radio - Generale",101 - Rai Radio 1
 https://icestreaming.rai.it/raiuno.mp3

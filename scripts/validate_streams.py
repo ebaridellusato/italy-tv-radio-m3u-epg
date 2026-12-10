@@ -32,7 +32,11 @@ def validate_m3u(path: str) -> list[str]:
                     ids.add(tid)
                 if token.startswith('tvg-chno="'):
                     lcn.append(int(token.split('"')[1]))
-            nxt = lines[i + 1] if i + 1 < len(lines) else ""
+            # Il URL segue EXTINF, ignorando direttive interne (#EXTVLCOPT, #KODIPROP...)
+            j = i + 1
+            while j < len(lines) and lines[j].startswith("#"):
+                j += 1
+            nxt = lines[j] if j < len(lines) else ""
             if not nxt.startswith("http"):
                 errors.append(f"M3U riga {i+1}: URL mancante o non http dopo #EXTINF")
     if lcn != sorted(lcn):

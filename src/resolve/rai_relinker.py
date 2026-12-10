@@ -1,15 +1,18 @@
 """Adapter RaiPlay — relinker ufficiale.
 
 Il relinker è l'entry-point STABILE: 
-  https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont={id}&output=45&forceUserAgent=raiplayappletv.m3u8
-risponde con un redirect 302 verso un URL Akamai tokenizzato che scade
-in poche ore. Per questo in playlist mettiamo l'URL del relinker (stabile),
-non quello tokenizzato (effimero). Il player segue il redirect da solo.
+  https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont={id}&output=7&forceUserAgent=raiplayappletv
+risponde con un redirect verso il manifest HLS. Dal settembre 2026 il
+relinker è gate per IP italiano e rifiuta User-Agent sconosciuti con 403:
+per questo la playlist include `user-agent="raiplayappletv"` per ogni
+canale Rai (attributo letto da TiviMate e dalla maggior parte dei player;
+il pattern è verificato su TiviMate 5.x). Da PC fuori Italia il relinker
+può comunque rifiutare: è geo-restrizione, non un link rotto.
 
 Questo adapter:
  - costruisce l'URL relinker dal cont_id
  - lo valida seguendo il redirect fino al manifest HLS
- - NON salva mai il token Akamai nei file del repo
+ - NON salva mai il token effimero nei file del repo
 """
 from __future__ import annotations
 
@@ -20,10 +23,11 @@ from src.resolve.validator import validate_stream
 log = logging.getLogger(__name__)
 
 RELINKER = "https://mediapolis.rai.it/relinker/relinkerServlet.htm"
+RAI_USER_AGENT = "raiplayappletv"
 
 
-def build_relinker_url(cont_id: str, output: str = "45") -> str:
-    return f"{RELINKER}?cont={cont_id}&output={output}&forceUserAgent=raiplayappletv.m3u8"
+def build_relinker_url(cont_id: str, output: str = "7") -> str:
+    return f"{RELINKER}?cont={cont_id}&output={output}&forceUserAgent={RAI_USER_AGENT}"
 
 
 def resolve_rai(cont_id: str) -> dict:
