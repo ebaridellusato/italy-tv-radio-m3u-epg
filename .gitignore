@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+# I token Akamai/Rai sono effimeri: mai committare URL risolti con token
+playlist/*.tokenized.m3u
+playlist/*.tmp
+# Cache EPG grezza (rigenerabile)
+cache/
+*.log
+.DS_Store
