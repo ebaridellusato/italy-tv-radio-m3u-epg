@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-10T13:05:57+00:00",
+  "generated_at_utc": "2026-12-10T13:43:08+00:00",
   "channels_total": 54,
-  "channels_validated": 0,
-  "channels_unvalidated": 54,
+  "channels_validated": 9,
+  "channels_unvalidated": 45,
   "programmes_total": 0,
   "channels": [
     {
@@ -11,7 +11,7 @@
       "tvg_id": "Rai1.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 2,
@@ -19,7 +19,7 @@
       "tvg_id": "Rai2.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 3,
@@ -27,7 +27,7 @@
       "tvg_id": "Rai3.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 4,
@@ -35,7 +35,7 @@
       "tvg_id": "Rete4.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 5,
@@ -43,7 +43,7 @@
       "tvg_id": "Canale5.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 6,
@@ -51,7 +51,7 @@
       "tvg_id": "Italia1.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 7,
@@ -59,7 +59,7 @@
       "tvg_id": "La7.it",
       "publisher": "la7",
       "validated": false,
-      "detail": "offline"
+      "detail": "candidato trovato, validazione dal runner non riuscita"
     },
     {
       "lcn": 8,
@@ -67,7 +67,7 @@
       "tvg_id": "TV8.it",
       "publisher": "discovery",
       "validated": false,
-      "detail": "offline"
+      "detail": "nessun HLS trovato nella pagina ufficiale: aggiornare l'adapter"
     },
     {
       "lcn": 9,
@@ -75,7 +75,7 @@
       "tvg_id": "Nove.it",
       "publisher": "discovery",
       "validated": false,
-      "detail": "offline"
+      "detail": "nessun HLS trovato nella pagina ufficiale: aggiornare l'adapter"
     },
     {
       "lcn": 20,
@@ -83,7 +83,7 @@
       "tvg_id": "Mediaset20.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 21,
@@ -91,7 +91,7 @@
       "tvg_id": "Rai4.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 22,
@@ -99,7 +99,7 @@
       "tvg_id": "Iris.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 23,
@@ -107,7 +107,7 @@
       "tvg_id": "Rai5.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 24,
@@ -115,7 +115,7 @@
       "tvg_id": "RaiMovie.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 25,
@@ -123,7 +123,7 @@
       "tvg_id": "RaiPremium.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 26,
@@ -131,7 +131,7 @@
       "tvg_id": "Cielo.it",
       "publisher": "discovery",
       "validated": false,
-      "detail": "offline"
+      "detail": "nessun HLS trovato nella pagina ufficiale: aggiornare l'adapter"
     },
     {
       "lcn": 27,
@@ -139,7 +139,7 @@
       "tvg_id": "Twentyseven.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 28,
@@ -147,7 +147,7 @@
       "tvg_id": "TV2000.it",
       "publisher": "tv2000",
       "validated": false,
-      "detail": "offline"
+      "detail": "pagina non raggiungibile"
     },
     {
       "lcn": 29,
@@ -155,7 +155,7 @@
       "tvg_id": "RaiGulp.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 30,
@@ -163,7 +163,7 @@
       "tvg_id": "RaiYoyo.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 31,
@@ -171,7 +171,7 @@
       "tvg_id": "RaiNews24.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 31,
@@ -179,7 +179,7 @@
       "tvg_id": "RealTime.it",
       "publisher": "discovery",
       "validated": false,
-      "detail": "offline"
+      "detail": "nessun HLS trovato nella pagina ufficiale: aggiornare l'adapter"
     },
     {
       "lcn": 33,
@@ -187,7 +187,7 @@
       "tvg_id": "RaiStoria.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 33,
@@ -195,7 +195,7 @@
       "tvg_id": "FoodNetwork.it",
       "publisher": "discovery",
       "validated": false,
-      "detail": "offline"
+      "detail": "nessun HLS trovato nella pagina ufficiale: aggiornare l'adapter"
     },
     {
       "lcn": 34,
@@ -203,7 +203,7 @@
       "tvg_id": "RaiCultura.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 35,
@@ -211,7 +211,7 @@
       "tvg_id": "Giallo.it",
       "publisher": "discovery",
       "validated": false,
-      "detail": "offline"
+      "detail": "nessun HLS trovato nella pagina ufficiale: aggiornare l'adapter"
     },
     {
       "lcn": 36,
@@ -219,7 +219,7 @@
       "tvg_id": "La5.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 37,
@@ -227,7 +227,7 @@
       "tvg_id": "Cine34.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 38,
@@ -235,7 +235,7 @@
       "tvg_id": "TopCrime.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 39,
@@ -243,7 +243,7 @@
       "tvg_id": "Boing.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 40,
@@ -251,7 +251,7 @@
       "tvg_id": "Cartoonito.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 41,
@@ -259,7 +259,7 @@
       "tvg_id": "Focus.it",
       "publisher": "discovery",
       "validated": false,
-      "detail": "offline"
+      "detail": "nessun HLS trovato nella pagina ufficiale: aggiornare l'adapter"
     },
     {
       "lcn": 45,
@@ -267,7 +267,7 @@
       "tvg_id": "Tgcom24.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 46,
@@ -275,7 +275,7 @@
       "tvg_id": "MediasetExtra.it",
       "publisher": "mediaset",
       "validated": false,
-      "detail": "offline"
+      "detail": "geo-blocco o CDN irraggiungibile dal runner"
     },
     {
       "lcn": 52,
@@ -283,7 +283,7 @@
       "tvg_id": "DMAX.it",
       "publisher": "discovery",
       "validated": false,
-      "detail": "offline"
+      "detail": "nessun HLS trovato nella pagina ufficiale: aggiornare l'adapter"
     },
     {
       "lcn": 58,
@@ -291,7 +291,7 @@
       "tvg_id": "RaiSport.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 101,
@@ -299,7 +299,7 @@
       "tvg_id": "RaiRadio1.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "rete irraggiungibile"
     },
     {
       "lcn": 102,
@@ -307,7 +307,7 @@
       "tvg_id": "RaiRadio2.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "rete irraggiungibile"
     },
     {
       "lcn": 103,
@@ -315,7 +315,7 @@
       "tvg_id": "RaiRadio3.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "rete irraggiungibile"
     },
     {
       "lcn": 104,
@@ -323,7 +323,7 @@
       "tvg_id": "RaiRadioLive.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "rete irraggiungibile"
     },
     {
       "lcn": 105,
@@ -331,39 +331,39 @@
       "tvg_id": "RaiRadioClassica.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "offline"
+      "detail": "rete irraggiungibile"
     },
     {
       "lcn": 107,
       "name": "Radio 105",
       "tvg_id": "Radio105.it",
       "publisher": "radio",
-      "validated": false,
-      "detail": "offline"
+      "validated": true,
+      "detail": "audio valido (audio/mpeg)"
     },
     {
       "lcn": 108,
       "name": "R101",
       "tvg_id": "R101.it",
       "publisher": "radio",
-      "validated": false,
-      "detail": "offline"
+      "validated": true,
+      "detail": "audio valido (audio/mpeg)"
     },
     {
       "lcn": 109,
       "name": "Virgin Radio",
       "tvg_id": "VirginRadio.it",
       "publisher": "radio",
-      "validated": false,
-      "detail": "offline"
+      "validated": true,
+      "detail": "audio valido (audio/mpeg)"
     },
     {
       "lcn": 110,
       "name": "Radio Monte Carlo",
       "tvg_id": "RadioMonteCarlo.it",
       "publisher": "radio",
-      "validated": false,
-      "detail": "offline"
+      "validated": true,
+      "detail": "audio valido (audio/mpeg)"
     },
     {
       "lcn": 111,
@@ -371,31 +371,31 @@
       "tvg_id": "RadioNorba.it",
       "publisher": "radio",
       "validated": false,
-      "detail": "offline"
+      "detail": "rete irraggiungibile"
     },
     {
       "lcn": 112,
       "name": "Radio Deejay",
       "tvg_id": "RadioDeejay.it",
       "publisher": "radio",
-      "validated": false,
-      "detail": "offline"
+      "validated": true,
+      "detail": "HLS valido"
     },
     {
       "lcn": 113,
       "name": "Radio Capital",
       "tvg_id": "RadioCapital.it",
       "publisher": "radio",
-      "validated": false,
-      "detail": "offline"
+      "validated": true,
+      "detail": "HLS valido"
     },
     {
       "lcn": 114,
       "name": "m2o",
       "tvg_id": "m2o.it",
       "publisher": "radio",
-      "validated": false,
-      "detail": "offline"
+      "validated": true,
+      "detail": "HLS valido"
     },
     {
       "lcn": 115,
@@ -403,23 +403,23 @@
       "tvg_id": "RadioItalia.it",
       "publisher": "radio",
       "validated": false,
-      "detail": "offline"
+      "detail": "HTTP 404"
     },
     {
       "lcn": 116,
       "name": "RTL 102.5",
       "tvg_id": "RTL1025.it",
       "publisher": "radio",
-      "validated": false,
-      "detail": "offline"
+      "validated": true,
+      "detail": "HLS valido"
     },
     {
       "lcn": 117,
       "name": "Radio Kiss Kiss Italia",
       "tvg_id": "RadioKissKiss.it",
       "publisher": "radio",
-      "validated": false,
-      "detail": "offline"
+      "validated": true,
+      "detail": "HLS valido"
     },
     {
       "lcn": 118,
@@ -427,7 +427,7 @@
       "tvg_id": "RadioDSR.it",
       "publisher": "radio",
       "validated": false,
-      "detail": "offline"
+      "detail": "HTTP 403"
     },
     {
       "lcn": 119,
@@ -435,8 +435,10 @@
       "tvg_id": "Radio24.it",
       "publisher": "radio",
       "validated": false,
-      "detail": "offline"
+      "detail": "rete irraggiungibile"
     }
   ],
-  "notes": []
+  "notes": [
+    "Guide ufficiali non raggiungibili: mantenuta l'ultima XMLTV valida in cache."
+  ]
 }

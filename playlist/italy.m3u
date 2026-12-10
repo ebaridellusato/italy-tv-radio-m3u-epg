@@ -20,7 +20,7 @@ https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(c5)/index
 https://live2.msf.cdn.mediaset.net/content/hls_h0_clr_vos/live/channel(i1)/index.m3u8
 
 #EXTINF:-1 tvg-id="La7.it" tvg-name="La7" tvg-chno="7" group-title="Generale",007 - La7
-https://www.la7.it/dirette-tv
+https://d15umi5iaezxgx.cloudfront.net/LA7/DRM/DASH-B/Live.mpd|https://d15umi5iaezxgx.cloudfront.net/LA7/DRM/HLS-B/Live.m3u8
 
 #EXTINF:-1 tvg-id="TV8.it" tvg-name="TV8" tvg-chno="8" group-title="Generale",008 - TV8
 https://www.discoveryplus.it/dirette-tv/tv8
