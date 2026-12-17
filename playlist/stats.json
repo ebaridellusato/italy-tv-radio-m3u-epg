@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T12:17:01+00:00",
+  "generated_at_utc": "2026-12-17T21:44:55+00:00",
   "channels_total": 46,
   "channels_validated": 16,
   "channels_unvalidated": 30,
@@ -19,7 +19,7 @@
       "tvg_id": "Rai2.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "HTTP 404"
+      "detail": "manifest HLS non riconosciuto"
     },
     {
       "lcn": 3,
