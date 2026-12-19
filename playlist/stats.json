@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T16:27:36+00:00",
+  "generated_at_utc": "2026-12-19T20:50:26+00:00",
   "channels_total": 46,
   "channels_validated": 16,
   "channels_unvalidated": 30,
@@ -11,7 +11,7 @@
       "tvg_id": "Rai1.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "manifest HLS non riconosciuto"
+      "detail": "HTTP 403"
     },
     {
       "lcn": 2,
@@ -75,7 +75,7 @@
       "tvg_id": "Rai4.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "manifest HLS non riconosciuto"
+      "detail": "HTTP 403"
     },
     {
       "lcn": 22,
@@ -91,7 +91,7 @@
       "tvg_id": "Rai5.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "manifest HLS non riconosciuto"
+      "detail": "HTTP 403"
     },
     {
       "lcn": 24,
@@ -155,7 +155,7 @@
       "tvg_id": "RaiStoria.it",
       "publisher": "rai",
       "validated": false,
-      "detail": "manifest HLS non riconosciuto"
+      "detail": "HTTP 403"
     },
     {
       "lcn": 34,
